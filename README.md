@@ -65,8 +65,8 @@ spring.datasource.password=root
 CREATE DATABASE project1;
 ```
 
-### 테스트 환경 (H2)
-테스트는 인메모리 H2 데이터베이스를 사용하므로 별도 설정이 필요 없습니다.
+### 테스트 환경 
+테스트는 MySQL 데이터베이스를 사용하므로 별도 설정이 필요합니다.
 
 ## 프로젝트 실행
 
@@ -147,9 +147,6 @@ Parent 1:N Child (Cascade.ALL, OrphanRemoval)
 Order 1:N OrderItem (Cascade.ALL, OrphanRemoval)
 ```
 
-## 강의 자료
-
-`강의자료.md` 파일을 참고하세요.
 
 ## 실습 방법
 
@@ -160,8 +157,7 @@ Order 1:N OrderItem (Cascade.ALL, OrphanRemoval)
 
 ## 주의사항
 
-- 테스트는 H2 인메모리 DB를 사용하므로 MySQL 설치 없이 실행 가능합니다
-- 운영 환경에서 실행하려면 MySQL이 필요합니다
+- 테스트는 MySQL을 사용합니다.
 - 각 테스트는 @Transactional이 적용되어 롤백됩니다
 
 ## SQL 로그 확인
